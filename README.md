@@ -18,11 +18,11 @@ Traditional e-commerce relies on manual searching, clicking, and form-filling. *
 
 A professional AI agent system that showcases the future of commerce:
 
-- **🧠 AI-First Design**: Built around GPT-4 intelligence for human-like shopping conversations
-- **🔗 Model Context Protocol (MCP)**: Cutting-edge architecture enabling AI agents to use tools autonomously
-- **⚡ Real-time Intelligence**: FastMCP + SSE transport for instant AI responses
-- **🎨 Visual Commerce**: Product images and modern UI for enhanced shopping experience
-- **🛒 Autonomous Shopping**: AI agent can search, order, and manage commerce tasks independently
+- **AI-First Design**: Built around GPT-4 intelligence for human-like shopping conversations
+- **Model Context Protocol (MCP)**: Cutting-edge architecture enabling AI agents to use tools autonomously
+- **Real-time Intelligence**: FastMCP + SSE transport for instant AI responses
+- **Visual Commerce**: Product images and modern UI for enhanced shopping experience
+- **Autonomous Shopping**: AI agent can search, order, and manage commerce tasks independently
 
 ## 🏗️ System Architecture
 
@@ -73,7 +73,7 @@ A professional AI agent system that showcases the future of commerce:
 1. Add tool definition to `mcp_server.py` in `setup_tools()` method
 2. Add tool implementation method (e.g., `async def _new_tool()`)
 
-## Application demo
-
+## 🎥 Application Demo
+[![Demo](Demo.gif)](https://github.com/user-attachments/assets/c8fb4255-8ec9-4848-94b5-a5786094aacf)
 
 ## You can find me on <a href="http://www.linkedin.com/in/harshit-mittal-52b292131"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/768px-LinkedIn_logo_initials.png" width="17" height="17" /></a>
